@@ -15,7 +15,7 @@ async function fetchOrders() {
   errorMessage.value = ''
 
   try {
-    const response = await fetch('/orders.json')
+    const response = await fetch('https://evancode.dev/task-files/wasl-orders.json')
     if (!response.ok) {
       throw new Error('Failed to load orders')
     }
